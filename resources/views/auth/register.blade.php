@@ -20,7 +20,7 @@
             <input type="password" name="password_confirmation" class="input" placeholder="Confirm Password"
                 required />
 
-            <button class="btn btn-neutral mt-4">Register</button>
+            <button class="btn btn-neutral mt-4" data-test="register-button">Register</button>
         </fieldset>
     </form>
 </x-layout>

@@ -5,9 +5,9 @@ use App\Http\Controllers\Auth\SessionsController;
 use App\Http\Controllers\IdeaController;
 use Illuminate\Support\Facades\Route;
 
-// Route::get('/', function () {
-//     return 'Placeholder for home page';
-// });
+Route::get('/', function () {
+    return 'Welcome';
+});
 
 Route::middleware(['auth'])->group(function () {
     Route::get('/ideas', [IdeaController::class, 'index'])->name('ideas.index');

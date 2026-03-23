@@ -9,6 +9,10 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 #[Guarded([])]
 class Idea extends Model
 {
+    protected $attributes = [
+        'state' => 'pending',
+    ];
+
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
